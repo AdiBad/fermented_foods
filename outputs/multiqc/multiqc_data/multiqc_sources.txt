@@ -1,0 +1,9 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR11605265_1	/home/aditya.badola/code_work/fermented_foods/data/fastqc/SRR11605265_1_fastqc.zip
+FastQC	all_sections	SRR11605267_1	/home/aditya.badola/code_work/fermented_foods/data/fastqc/SRR11605267_1_fastqc.zip
+FastQC	all_sections	SRR11605263_2	/home/aditya.badola/code_work/fermented_foods/data/fastqc/SRR11605263_2_fastqc.zip
+FastQC	all_sections	SRR11605267_2	/home/aditya.badola/code_work/fermented_foods/data/fastqc/SRR11605267_2_fastqc.zip
+FastQC	all_sections	SRR11605265_2	/home/aditya.badola/code_work/fermented_foods/data/fastqc/SRR11605265_2_fastqc.zip
+FastQC	all_sections	SRR11605268_2	/home/aditya.badola/code_work/fermented_foods/data/fastqc/SRR11605268_2_fastqc.zip
+FastQC	all_sections	SRR11605266_1	/home/aditya.badola/code_work/fermented_foods/data/fastqc/SRR11605266_1_fastqc.zip
+FastQC	all_sections	SRR11605269_2	/home/aditya.badola/code_work/fermented_foods/data/fastqc/SRR11605269_2_fastqc.zip
