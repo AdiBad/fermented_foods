@@ -6,9 +6,11 @@ This repo contains python based workflows to analyze gut bacterial profiles affi
 **Pipeline, in a nut-shell**
 ```mermaid
 flowchart LR
-    A["Raw reads: PRJNA603575<br/>16 yoghurt and supplement metagenomes"] --> B["FastQC<br/>per-file read quality"]
-    B --> C["MultiQC<br/>combined QC report"]
-    A --> D["sylph sketch + profile<br/>species detection and abundance"]
+    A["Raw reads: PRJNA603575<br/>16 yoghurt and supplement metagenomes"] --> T["fastp<br/>adapter and quality trimming, QC"]
+    T --> C["MultiQC<br/>combined QC report"]
+    T -. "optional" .-> B["FastQC<br/>check trimmed reads"]
+    B -.-> C
+    T --> D["sylph sketch + profile<br/>species detection and abundance"]
     DB[("GTDB r220<br/>bacteria + archaea")] --> D
     C -. "QC check before profiling" .-> D
     D --> E["sylph-tax<br/>GTDB taxonomy, merged table"]
@@ -19,34 +21,42 @@ flowchart LR
 
 Fetching data from PRJNA603575 accession.
 
-1. Fetch FTP links of FASTQ files using EBI API
-> `API="https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA603575&result=read_run&format=tsv"`<br>
-`wget -O metadata/PRJNA603575_metadata.tsv "$API&fields=run_accession,sample_accession,sample_title,library_strategy,library_layout,fastq_ftp,fastq_md5"`<br>
-`wget -qO- "$API&fields=fastq_bytes" | tr ';\t' '\n\n' | awk '{s+=$1} END {print s/1e9 " GB"}'`
+1. Fetch FTP links of 32 FASTQ files using EBI API
+> `bash /modules/downloads/fetch_fastq_files.sh`
 
-This leaves us with 15GB FASTQ data.
-
-2. Download FASTQ files 
-> `grep -oE 'ftp\.sra[^;[:space:]]+' metadata/PRJNA603575_metadata.tsv | sed 's|^|https://|' | wget -c --retry-connrefused --waitretry=30 --tries=20 -P fastq -i -`
-
-This downloads a total of 16 samples (32 paired read files).
+This leaves us with 15GB FASTQ data of 16 samples (32 paired read files).
 
 ### Database setup
 
-GTDB R220 Bacteria-Archaea references
+1. Sylph sketches of GTDB R220 Bacteria-Archaea references
 
 > `wget -c https://box.ywyu.net/sylph-stuff/gtdb-r220-c200-dbv1.syldb`
+
+2. Add r220 taxonomy
+> sylph-tax download --download-to tax_db
 
 ### Environment setup
 
 ```
-conda create -n sylph -c conda-forge -c bioconda sylph sylph-tax fastqc multiqc
+conda create -n sylph -c conda-forge -c bioconda sylph sylph-tax fastqc fastp multiqc
 conda activate sylph
 ```
+For future usage, only call `conda activate sylph`
 
 ### Workflow setup
 
-Quality control
-1. `fastqc * -o fastqc/`
-2. `multiqc fastqc/ -o multiqc/`
+#### Quality control
+1. Quality statistics + trimming performed by `FASTP`
+> `python /modules/quality_control/call_fastp.py <input_path> <output_path>`
+2. (Optional) To get additional insights about trimmed reads by `FASTQC`  
+> `python /modules/quality_control/call_fastqc.py <input_path> <output_path>`
 
+   - _Includes stats about GC content, Phred scores across each base position, validate FASTP_
+3. Summarize FASTQC/FASTP's read-quality reports as HTML
+> `python /modules/quality_control/multiqc.py <input_path> <output_path>`
+
+#### Reads classification
+
+1. Reads sketch generation: 
+2. Reads classification against GTDB R220 sketch database
+3. Adding taxonomy from downloaded sylph taxonomy tables
