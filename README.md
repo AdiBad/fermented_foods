@@ -32,8 +32,8 @@ This leaves us with 15GB FASTQ data of 16 samples (32 paired read files).
 
 > `wget -c https://box.ywyu.net/sylph-stuff/gtdb-r220-c200-dbv1.syldb`
 
-2. Add r220 taxonomy
-> sylph-tax download --download-to tax_db
+2. Add available Sylph taxonomy tables
+> `bash modules/downloads/fetch_gtdb_taxonomies.sh <database_path>`
 
 ### Environment setup
 
@@ -57,6 +57,8 @@ For future usage, only call `conda activate sylph`
 
 #### Reads classification
 
-1. Reads sketch generation: 
+1. Reads sketch generation
 2. Reads classification against GTDB R220 sketch database
-3. Adding taxonomy from downloaded sylph taxonomy tables
+3. Assigning taxonomy from downloaded sylph taxonomy tables
+4. Merge samples to one table
+
