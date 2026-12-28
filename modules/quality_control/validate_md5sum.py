@@ -77,7 +77,7 @@ if __name__ == '__main__':
         })
     md5sum_output = os.path.join(args.output_path, 'quality_control', 'md5sum')
     os.makedirs(md5sum_output, exist_ok=True)
-    pd.DataFrame(validated_records).to_csv(os.path.join(
-        md5sum_output, 'validated_states.csv'))
+    pd.DataFrame(validated_records).sort_values(by='file').to_csv(
+        os.path.join(md5sum_output, 'validated_states.csv'))
 
     logging.info('Analysis completed.')
