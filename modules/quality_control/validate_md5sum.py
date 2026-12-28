@@ -8,7 +8,9 @@ import argparse
 from pathlib import Path
 import logging
 
-logging.basicConfig(level=logging.INFO)
+logging.basicConfig(format='%(asctime)s %(levelname)-8s %(message)s',
+                    level=logging.INFO,
+                    datefmt='%Y-%m-%d %H:%M:%S')
 
 
 def calculate_md5sum(fastq_filepath: str) -> str:
@@ -78,6 +80,6 @@ if __name__ == '__main__':
     md5sum_output = os.path.join(args.output_path, 'quality_control', 'md5sum')
     os.makedirs(md5sum_output, exist_ok=True)
     pd.DataFrame(validated_records).sort_values(by='file').to_csv(
-        os.path.join(md5sum_output, 'validated_states.csv'))
+        os.path.join(md5sum_output, 'validated_states.csv'), index=False)
 
     logging.info('Analysis completed.')

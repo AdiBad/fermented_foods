@@ -7,7 +7,9 @@ import argparse
 from pathlib import Path
 import logging
 
-logging.basicConfig(level=logging.INFO)
+logging.basicConfig(format='%(asctime)s %(levelname)-8s %(message)s',
+                    level=logging.INFO,
+                    datefmt='%Y-%m-%d %H:%M:%S')
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(
@@ -26,7 +28,7 @@ if __name__ == '__main__':
     # fetch each file path as a separate glob item
     fastq_files = Path(args.input_path).glob(r'*_1.fastq.gz')
     for r1_file in fastq_files:
-        sample_name = r1_file.stem.strip('_1.fastq')[0]
+        sample_name = r1_file.stem.split('_1.fastq')[0]
         r2_file = Path(str(r1_file).replace('_1.fastq', '_2.fastq'))
         cmd = [
             'fastp',
