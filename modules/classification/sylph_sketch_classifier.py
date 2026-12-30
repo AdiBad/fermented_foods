@@ -1,12 +1,12 @@
 """
 Classify sylph sketches against input database.
 """
-from pathlib import Path
-import os
-import subprocess
 import argparse
-
 import logging
+import os
+from pathlib import Path
+import subprocess
+
 logging.basicConfig(format='%(asctime)s %(levelname)-8s %(message)s',
                     level=logging.INFO,
                     datefmt='%Y-%m-%d %H:%M:%S')

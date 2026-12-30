@@ -1,12 +1,13 @@
 """
 Calculate MD5 sum from FASTQ files to ensure data integrity of FTP downloads.
 """
-import pandas as pd
-import hashlib
-import os
 import argparse
-from pathlib import Path
+import hashlib
 import logging
+import os
+from pathlib import Path
+
+import pandas as pd
 
 logging.basicConfig(format='%(asctime)s %(levelname)-8s %(message)s',
                     level=logging.INFO,

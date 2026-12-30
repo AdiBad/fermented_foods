@@ -1,11 +1,11 @@
 """
 Call FASTP tool on input directory to get quality statistics and trimmed reads.
 """
-import os
-import subprocess
 import argparse
-from pathlib import Path
 import logging
+import os
+from pathlib import Path
+import subprocess
 
 logging.basicConfig(format='%(asctime)s %(levelname)-8s %(message)s',
                     level=logging.INFO,

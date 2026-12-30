@@ -1,12 +1,12 @@
 """
 Prepare sylph sketches for sequenced reads in input directory.
 """
-from pathlib import Path
-import os
-import subprocess
 import argparse
-
 import logging
+import os
+from pathlib import Path
+import subprocess
+
 logging.basicConfig(format='%(asctime)s %(levelname)-8s %(message)s',
                     level=logging.INFO,
                     datefmt='%Y-%m-%d %H:%M:%S')

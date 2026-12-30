@@ -60,5 +60,15 @@ For future usage, only call `conda activate sylph`
 1. Reads sketch generation
 2. Reads classification against GTDB R220 sketch database
 3. Assigning taxonomy from downloaded sylph taxonomy tables
-4. Merge samples to one table
+4. Concatentate all classified samples results as one summary table
+5. Alpha diversity in terms of richness and shannon diversity
+6. Beta diversity in terms of PCoA based on jaccard/bray-curtis dissimilarity distance
+7. Differential taxa abundance analysis
+8. Metabolite analysis for detected metabolites vs expected from literature on fermented foods
+
+## Code cleanup and tips
+
+1. Always run ` isort --multi-line=4 * --line-length 79 --float-to-top --force-sort-within-sections --combine-as` before commiting changes for maintained order of code quality
+2. Commit with scope for all files
+3. Keep output data outisde of repo to retain only code skeleton. Minimal representative data can be moved in scope.
 

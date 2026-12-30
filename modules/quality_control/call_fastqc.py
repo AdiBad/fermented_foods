@@ -1,12 +1,12 @@
 """
 Call FASTQC tool on input directory.
 """
-import os
-import subprocess
 import argparse
 import glob
-
 import logging
+import os
+import subprocess
+
 logging.basicConfig(format='%(asctime)s %(levelname)-8s %(message)s',
                     level=logging.INFO,
                     datefmt='%Y-%m-%d %H:%M:%S')
