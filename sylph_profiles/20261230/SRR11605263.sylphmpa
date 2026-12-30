@@ -1,0 +1,41 @@
+#SampleID	SRR11605263	Taxonomies_used:['GTDB_r220']
+clade_name	relative_abundance	sequence_abundance	ANI (if strain-level)	Coverage (if strain-level)
+d__Bacteria	100.0	95.56949999999999	NA	NA
+d__Bacteria|p__Bacillota	62.921099999999996	62.4728	NA	NA
+d__Bacteria|p__Actinomycetota	37.0601	33.04750000000001	NA	NA
+d__Bacteria|p__Pseudomonadota	0.0188	0.0492	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli	62.921099999999996	62.4728	NA	NA
+d__Bacteria|p__Actinomycetota|c__Actinomycetes	37.0601	33.04750000000001	NA	NA
+d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria	0.0188	0.0492	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales	62.8848	62.434	NA	NA
+d__Bacteria|p__Actinomycetota|c__Actinomycetes|o__Actinomycetales	37.0601	33.04750000000001	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Bacillales	0.0363	0.0388	NA	NA
+d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales	0.0188	0.0492	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Lactobacillaceae	62.8347	62.3946	NA	NA
+d__Bacteria|p__Actinomycetota|c__Actinomycetes|o__Actinomycetales|f__Bifidobacteriaceae	37.0601	33.04750000000001	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Streptococcaceae	0.0501	0.0394	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Bacillales|f__Anoxybacillaceae	0.0363	0.0388	NA	NA
+d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Pseudomonadaceae	0.0188	0.0492	NA	NA
+d__Bacteria|p__Actinomycetota|c__Actinomycetes|o__Actinomycetales|f__Bifidobacteriaceae|g__Bifidobacterium	37.0601	33.04750000000001	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Lactobacillaceae|g__Lactiplantibacillus	32.4678	39.4538	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Lactobacillaceae|g__Lactobacillus	30.3669	22.9408	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Streptococcaceae|g__Streptococcus	0.0501	0.0394	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Bacillales|f__Anoxybacillaceae|g__Geobacillus	0.0288	0.0308	NA	NA
+d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Pseudomonadaceae|g__Pseudomonas_E	0.0188	0.0492	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Bacillales|f__Anoxybacillaceae|g__Anoxybacillus	0.0075	0.008	NA	NA
+d__Bacteria|p__Actinomycetota|c__Actinomycetes|o__Actinomycetales|f__Bifidobacteriaceae|g__Bifidobacterium|s__Bifidobacterium longum	37.0514	33.0412	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Lactobacillaceae|g__Lactiplantibacillus|s__Lactiplantibacillus plantarum	32.4678	39.4538	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Lactobacillaceae|g__Lactobacillus|s__Lactobacillus helveticus	30.3669	22.9408	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Streptococcaceae|g__Streptococcus|s__Streptococcus thermophilus	0.0501	0.0394	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Bacillales|f__Anoxybacillaceae|g__Geobacillus|s__Geobacillus stearothermophilus	0.0288	0.0308	NA	NA
+d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Pseudomonadaceae|g__Pseudomonas_E|s__Pseudomonas_E veronii	0.0188	0.0492	NA	NA
+d__Bacteria|p__Actinomycetota|c__Actinomycetes|o__Actinomycetales|f__Bifidobacteriaceae|g__Bifidobacterium|s__Bifidobacterium animalis	0.0087	0.0063	NA	NA
+d__Bacteria|p__Bacillota|c__Bacilli|o__Bacillales|f__Anoxybacillaceae|g__Anoxybacillus|s__Anoxybacillus flavithermus_G	0.0075	0.008	NA	NA
+d__Bacteria|p__Actinomycetota|c__Actinomycetes|o__Actinomycetales|f__Bifidobacteriaceae|g__Bifidobacterium|s__Bifidobacterium longum|t__GCF_000196555.1	37.0514	33.0412	98.93	252.597
+d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Lactobacillaceae|g__Lactiplantibacillus|s__Lactiplantibacillus plantarum|t__GCF_014131735.1	32.4678	39.4538	99.28	221.348
+d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Lactobacillaceae|g__Lactobacillus|s__Lactobacillus helveticus|t__GCF_000160855.1	30.3669	22.9408	98.56	207.025
+d__Bacteria|p__Bacillota|c__Bacilli|o__Lactobacillales|f__Streptococcaceae|g__Streptococcus|s__Streptococcus thermophilus|t__GCF_010120595.1	0.0501	0.0394	98.25	0.342
+d__Bacteria|p__Bacillota|c__Bacilli|o__Bacillales|f__Anoxybacillaceae|g__Geobacillus|s__Geobacillus stearothermophilus|t__GCF_030369615.1	0.0288	0.0308	98.91	0.196
+d__Bacteria|p__Pseudomonadota|c__Gammaproteobacteria|o__Pseudomonadales|f__Pseudomonadaceae|g__Pseudomonas_E|s__Pseudomonas_E veronii|t__GCF_001439695.1	0.0188	0.0492	97.64	0.128
+d__Bacteria|p__Actinomycetota|c__Actinomycetes|o__Actinomycetales|f__Bifidobacteriaceae|g__Bifidobacterium|s__Bifidobacterium animalis|t__GCF_000260715.1	0.0087	0.0063	96.85	0.059
+d__Bacteria|p__Bacillota|c__Bacilli|o__Bacillales|f__Anoxybacillaceae|g__Anoxybacillus|s__Anoxybacillus flavithermus_G|t__GCF_002197485.1	0.0075	0.008	100.0	0.051
